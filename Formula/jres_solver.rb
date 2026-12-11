@@ -1,15 +1,15 @@
 class JresSolver < Formula
   desc "JSON.Racing Endurance Schedule Solver"
   homepage "https://github.com/popmonkey/jres_solver_cpp"
-  version "3.1.1"
+  version "3.2.0"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/popmonkey/jres_solver_cpp/releases/download/v3.1.1/jres_solver-v3_1_1-darwin-arm64.tar.gz"
-      sha256 "d43523d6543444ceaf61e527b6bc3091442d22c3c6c30cf72ea119ff399dbf1d"
+      url "https://github.com/popmonkey/jres_solver_cpp/releases/download/v3.2.0/jres_solver-v3_2_0-darwin-arm64.tar.gz"
+      sha256 "52a7fe5782b96ccd9dab41ad5b81e2e95bd1cf8708aa18c0c95b6009fa76d4d7"
     else
-      url "https://github.com/popmonkey/jres_solver_cpp/releases/download/v3.1.1/jres_solver-v3_1_1-darwin-x64.tar.gz"
-      sha256 "a6e286bca30619fd37560c01e2906e0ac1fe4725e5574daaef0581f11dba1441"
+      url "https://github.com/popmonkey/jres_solver_cpp/releases/download/v3.2.0/jres_solver-v3_2_0-darwin-x64.tar.gz"
+      sha256 "de5ecfd8a356034f4f953ab6516b9a62b03e3cd5cd8159b194d180bace5c1cae"
     end
   end
 
